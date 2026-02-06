@@ -1,0 +1,79 @@
+{
+  "scenarioId": "1769673906966",
+  "narrative": "Alexandra and Julian Sanchez have been searching for their dream home in Lansing, Michigan for what feels like an eternity. After months of browsing online listings and attending open houses, they finally connected with Samantha Lee and Michael Kim, two experienced agents at Michigan Realty Group. Under the supervision of Lisa Nguyen and Brian Hall, Samantha and Michael have been guiding the couple through the often-daunting process of finding the perfect property.\n\nOn January 29, 2026, Alexandra and Julian decided to formalize their working relationship with Samantha and Michael by signing a buyer's agency agreement. The couple currently resides at 2345 Oakwood Drive in Lansing, and they can be reached at (517) 555-0198 or (517) 555-0173, or via email at asanchez@email.com and jsanchez@email.com, respectively. As they navigated the paperwork, Samantha explained that the agreement would remain in effect for over a year, expiring on April 29, 2027.\n\nAs they worked through the details, Alexandra and Julian learned that Samantha and Michael would earn a commission of 2.5% of the purchase price, paid by the seller at closing. They were comfortable with this arrangement, knowing that Samantha and Michael's expertise would be invaluable in finding their ideal home. With the agreement in place, the couple was eager to begin their home search in earnest, and they looked forward to working closely with Samantha and Michael to make their dreams a reality. Any payments due to Michigan Realty Group would be sent to the couple's current address, 2345 Oakwood Drive, Lansing, MI 48906.",
+  "fields": [
+    {
+      "name": "Contract Date",
+      "value": "January 29, 2026"
+    },
+    {
+      "name": "Expiration",
+      "value": "April 29, 2027"
+    },
+    {
+      "name": "Brokerage Firm",
+      "value": "Michigan Realty Group"
+    },
+    {
+      "name": "Designated Agent(s)",
+      "value": "Samantha Lee and Michael Kim"
+    },
+    {
+      "name": "Designated Agent's Email Address",
+      "value": "samantha.lee@michiganrealtygroup.com"
+    },
+    {
+      "name": "Supervisory Broker(s)",
+      "value": "Lisa Nguyen and Brian Hall"
+    },
+    {
+      "name": "Buyer(s)",
+      "value": "Alexandra and Julian Sanchez"
+    },
+    {
+      "name": "Buyer's Home Address",
+      "value": "2345 Oakwood Drive, Lansing, MI 48906"
+    },
+    {
+      "name": "Buyer's Email Address(es)",
+      "value": "asanchez@email.com, jsanchez@email.com"
+    },
+    {
+      "name": "Buyer's Phone Number(s)",
+      "value": "(517) 555-0198, (517) 555-0173"
+    },
+    {
+      "name": "Insert address(es) to pay Broker",
+      "value": "2345 Oakwood Drive, Lansing, MI 48906"
+    },
+    {
+      "name": "Fees to pay Broker as follows (check as applicable)",
+      "value": "2.5% of purchase price"
+    },
+    {
+      "name": "Presented by Designated Agent (check as applicable)",
+      "value": "Yes"
+    },
+    {
+      "name": "Broker",
+      "value": "Michigan Realty Group"
+    },
+    {
+      "name": "Buyer",
+      "value": "Alexandra and Julian Sanchez"
+    },
+    {
+      "name": "Designated Agent",
+      "value": "Samantha Lee and Michael Kim"
+    },
+    {
+      "name": "Date",
+      "value": "January 29, 2026"
+    },
+    {
+      "name": "Date",
+      "value": "January 29, 2026"
+    }
+  ],
+  "generatedAt": "2026-01-29T08:05:07.086Z"
+}

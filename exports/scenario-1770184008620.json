@@ -1,0 +1,140 @@
+{
+  "scenarioId": "1770184008620",
+  "narrative": "Article generation failed: Authentication error",
+  "answerKey": {
+    "textFields": [
+      {
+        "name": "PM Brokerage Firm",
+        "value": "Sample PM Brokerage Firm",
+        "section": "Page 1 - Broker Info",
+        "fieldType": "text"
+      },
+      {
+        "name": "Designated Agent(s)",
+        "value": "Sample Designated Agent(s)",
+        "section": "Page 1 - Agent Info",
+        "fieldType": "text"
+      },
+      {
+        "name": "Buyer's Email Address",
+        "value": "Sample Buyer's Email Address",
+        "section": "Page 1 - Buyer Info",
+        "fieldType": "text"
+      },
+      {
+        "name": "Supervisory Broker(s)",
+        "value": "Sample Supervisory Broker(s)",
+        "section": "Page 1 - Broker Info",
+        "fieldType": "text"
+      },
+      {
+        "name": "Buyer(s)",
+        "value": "Sample Buyer(s)",
+        "section": "Page 1 - Buyer Info",
+        "fieldType": "text"
+      },
+      {
+        "name": "Buyer's Home Address",
+        "value": "Sample Buyer's Home Address",
+        "section": "Page 1 - Buyer Info",
+        "fieldType": "text"
+      },
+      {
+        "name": "Buyer's Email Address(es)",
+        "value": "Sample Buyer's Email Address(es)",
+        "section": "Page 1 - Buyer Info",
+        "fieldType": "text"
+      },
+      {
+        "name": "Buyer's Phone Number(s)",
+        "value": "Sample Buyer's Phone Number(s)",
+        "section": "Page 1 - Buyer Info",
+        "fieldType": "text"
+      },
+      {
+        "name": "Insert address(es)",
+        "value": "Sample Insert address(es)",
+        "section": "Page 1 - Property Info",
+        "fieldType": "text"
+      },
+      {
+        "name": "Broker)   (Buyer) (Designated Agent)   (Buyer) Date",
+        "value": "Sample Broker)   (Buyer) (Designated Agent)   (Buyer) Date",
+        "section": "Page 1 - Broker Info",
+        "fieldType": "text"
+      },
+      {
+        "name": "Date",
+        "value": "Sample Date",
+        "section": "Page 4 - Signature Section",
+        "fieldType": "text"
+      }
+    ],
+    "checkboxes": [
+      {
+        "name": "Check Box 18",
+        "label": "Any real property in Michigan",
+        "expected": false,
+        "section": "Page 1 - Property Type",
+        "fieldType": "checkbox"
+      },
+      {
+        "name": "Check Box 19",
+        "label": "Specific property only",
+        "expected": true,
+        "section": "Page 1 - Property Type",
+        "fieldType": "checkbox"
+      },
+      {
+        "name": "Check Box 21",
+        "label": "Retainer Fee",
+        "expected": false,
+        "section": "Page 2 - Payment Type",
+        "fieldType": "checkbox"
+      },
+      {
+        "name": "Check Box 22",
+        "label": "Hourly Fee",
+        "expected": false,
+        "section": "Page 2 - Payment Type",
+        "fieldType": "checkbox"
+      },
+      {
+        "name": "Check Box 23",
+        "label": "Flat Fee",
+        "expected": false,
+        "section": "Page 2 - Payment Type",
+        "fieldType": "checkbox"
+      },
+      {
+        "name": "Check Box 24",
+        "label": "Commission",
+        "expected": true,
+        "section": "Page 2 - Payment Type",
+        "fieldType": "checkbox"
+      },
+      {
+        "name": "Check Box 28",
+        "label": "Agreement terminates for seller property",
+        "expected": false,
+        "section": "Page 3 - Conflict of Interest",
+        "fieldType": "checkbox"
+      },
+      {
+        "name": "Check Box 29",
+        "label": "Dual agent",
+        "expected": true,
+        "section": "Page 3 - Conflict of Interest",
+        "fieldType": "checkbox"
+      },
+      {
+        "name": "Check Box 30",
+        "label": "Transaction coordinator",
+        "expected": false,
+        "section": "Page 3 - Conflict of Interest",
+        "fieldType": "checkbox"
+      }
+    ]
+  },
+  "generatedAt": "2026-02-04T05:46:48.797Z"
+}

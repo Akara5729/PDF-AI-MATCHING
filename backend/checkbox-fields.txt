@@ -1,0 +1,333 @@
+=== EXTRACTING ALL FORM FIELDS (including checkboxes) ===
+
+
+--- PAGE 1 ---
+Total annotations: 14
+
+Type: Widget
+  fieldType: Tx
+  fieldName: Text Field 48
+  fieldValue: ""
+  buttonValue: N/A
+  checkBox: N/A
+  radioButton: N/A
+  exportValue: N/A
+---
+Type: Widget
+  fieldType: Tx
+  fieldName: Text Field 49
+  fieldValue: ""
+  buttonValue: N/A
+  checkBox: N/A
+  radioButton: N/A
+  exportValue: N/A
+---
+Type: Widget
+  fieldType: Tx
+  fieldName: Text Field 50
+  fieldValue: ""
+  buttonValue: N/A
+  checkBox: N/A
+  radioButton: N/A
+  exportValue: N/A
+---
+Type: Widget
+  fieldType: Tx
+  fieldName: Text Field 51
+  fieldValue: ""
+  buttonValue: N/A
+  checkBox: N/A
+  radioButton: N/A
+  exportValue: N/A
+---
+Type: Widget
+  fieldType: Tx
+  fieldName: Text Field 52
+  fieldValue: ""
+  buttonValue: N/A
+  checkBox: N/A
+  radioButton: N/A
+  exportValue: N/A
+---
+Type: Widget
+  fieldType: Tx
+  fieldName: Text Field 53
+  fieldValue: ""
+  buttonValue: N/A
+  checkBox: N/A
+  radioButton: N/A
+  exportValue: N/A
+---
+Type: Widget
+  fieldType: Tx
+  fieldName: Text Field 55
+  fieldValue: ""
+  buttonValue: N/A
+  checkBox: N/A
+  radioButton: N/A
+  exportValue: N/A
+---
+Type: Widget
+  fieldType: Tx
+  fieldName: Text Field 56
+  fieldValue: ""
+  buttonValue: N/A
+  checkBox: N/A
+  radioButton: N/A
+  exportValue: N/A
+---
+Type: Widget
+  fieldType: Tx
+  fieldName: Text Field 57
+  fieldValue: ""
+  buttonValue: N/A
+  checkBox: N/A
+  radioButton: N/A
+  exportValue: N/A
+---
+Type: Widget
+  fieldType: Tx
+  fieldName: Text Field 58
+  fieldValue: ""
+  buttonValue: N/A
+  checkBox: N/A
+  radioButton: N/A
+  exportValue: N/A
+---
+Type: Widget
+  fieldType: Tx
+  fieldName: Text Field 59
+  fieldValue: ""
+  buttonValue: N/A
+  checkBox: N/A
+  radioButton: N/A
+  exportValue: N/A
+---
+Type: Widget
+  fieldType: Btn
+  fieldName: Check Box 18
+  fieldValue: "Off"
+  buttonValue: N/A
+  checkBox: true
+  radioButton: N/A
+  exportValue: Yes
+---
+Type: Widget
+  fieldType: Btn
+  fieldName: Check Box 19
+  fieldValue: "Off"
+  buttonValue: N/A
+  checkBox: true
+  radioButton: N/A
+  exportValue: Yes
+---
+Type: Widget
+  fieldType: Tx
+  fieldName: Text Field 88
+  fieldValue: ""
+  buttonValue: N/A
+  checkBox: N/A
+  radioButton: N/A
+  exportValue: N/A
+---
+
+--- PAGE 2 ---
+Total annotations: 11
+
+Type: Widget
+  fieldType: Btn
+  fieldName: Check Box 21
+  fieldValue: "Off"
+  buttonValue: N/A
+  checkBox: true
+  radioButton: N/A
+  exportValue: Yes
+---
+Type: Widget
+  fieldType: Tx
+  fieldName: Text Field 93
+  fieldValue: ""
+  buttonValue: N/A
+  checkBox: N/A
+  radioButton: N/A
+  exportValue: N/A
+---
+Type: Widget
+  fieldType: Btn
+  fieldName: Check Box 22
+  fieldValue: "Off"
+  buttonValue: N/A
+  checkBox: true
+  radioButton: N/A
+  exportValue: Yes
+---
+Type: Widget
+  fieldType: Tx
+  fieldName: Text Field 94
+  fieldValue: ""
+  buttonValue: N/A
+  checkBox: N/A
+  radioButton: N/A
+  exportValue: N/A
+---
+Type: Widget
+  fieldType: Btn
+  fieldName: Check Box 23
+  fieldValue: "Off"
+  buttonValue: N/A
+  checkBox: true
+  radioButton: N/A
+  exportValue: Yes
+---
+Type: Widget
+  fieldType: Tx
+  fieldName: Text Field 95
+  fieldValue: ""
+  buttonValue: N/A
+  checkBox: N/A
+  radioButton: N/A
+  exportValue: N/A
+---
+Type: Widget
+  fieldType: Tx
+  fieldName: Text Field 96
+  fieldValue: ""
+  buttonValue: N/A
+  checkBox: N/A
+  radioButton: N/A
+  exportValue: N/A
+---
+Type: Widget
+  fieldType: Btn
+  fieldName: Check Box 24
+  fieldValue: "Off"
+  buttonValue: N/A
+  checkBox: true
+  radioButton: N/A
+  exportValue: Yes
+---
+Type: Widget
+  fieldType: Tx
+  fieldName: Text Field 97
+  fieldValue: ""
+  buttonValue: N/A
+  checkBox: N/A
+  radioButton: N/A
+  exportValue: N/A
+---
+Type: Widget
+  fieldType: Tx
+  fieldName: Text Field 98
+  fieldValue: ""
+  buttonValue: N/A
+  checkBox: N/A
+  radioButton: N/A
+  exportValue: N/A
+---
+Type: Widget
+  fieldType: Tx
+  fieldName: Text Field 110
+  fieldValue: ""
+  buttonValue: N/A
+  checkBox: N/A
+  radioButton: N/A
+  exportValue: N/A
+---
+
+--- PAGE 3 ---
+Total annotations: 3
+
+Type: Widget
+  fieldType: Btn
+  fieldName: Check Box 28
+  fieldValue: "Off"
+  buttonValue: N/A
+  checkBox: true
+  radioButton: N/A
+  exportValue: Yes
+---
+Type: Widget
+  fieldType: Btn
+  fieldName: Check Box 29
+  fieldValue: "Off"
+  buttonValue: N/A
+  checkBox: true
+  radioButton: N/A
+  exportValue: Yes
+---
+Type: Widget
+  fieldType: Btn
+  fieldName: Check Box 30
+  fieldValue: "Off"
+  buttonValue: N/A
+  checkBox: true
+  radioButton: N/A
+  exportValue: Yes
+---
+
+--- PAGE 4 ---
+Total annotations: 7
+
+Type: Widget
+  fieldType: Tx
+  fieldName: Text Field 1011
+  fieldValue: ""
+  buttonValue: N/A
+  checkBox: N/A
+  radioButton: N/A
+  exportValue: N/A
+---
+Type: Widget
+  fieldType: Tx
+  fieldName: Text Field 1012
+  fieldValue: ""
+  buttonValue: N/A
+  checkBox: N/A
+  radioButton: N/A
+  exportValue: N/A
+---
+Type: Widget
+  fieldType: Tx
+  fieldName: Text Field 1013
+  fieldValue: ""
+  buttonValue: N/A
+  checkBox: N/A
+  radioButton: N/A
+  exportValue: N/A
+---
+Type: Widget
+  fieldType: Tx
+  fieldName: Text Field 1014
+  fieldValue: ""
+  buttonValue: N/A
+  checkBox: N/A
+  radioButton: N/A
+  exportValue: N/A
+---
+Type: Widget
+  fieldType: Tx
+  fieldName: Text Field 103
+  fieldValue: ""
+  buttonValue: N/A
+  checkBox: N/A
+  radioButton: N/A
+  exportValue: N/A
+---
+Type: Widget
+  fieldType: Tx
+  fieldName: Text Field 105
+  fieldValue: ""
+  buttonValue: N/A
+  checkBox: N/A
+  radioButton: N/A
+  exportValue: N/A
+---
+Type: Widget
+  fieldType: Tx
+  fieldName: Text Field 1015
+  fieldValue: ""
+  buttonValue: N/A
+  checkBox: N/A
+  radioButton: N/A
+  exportValue: N/A
+---

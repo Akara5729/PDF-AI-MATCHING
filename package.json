@@ -1,0 +1,29 @@
+{
+  "name": "pdf_matcing",
+  "version": "1.0.0",
+  "description": "PDF Matching AI - Generate articles from PDF forms and match user answers",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev:backend": "bun run backend/server.ts",
+    "dev:frontend": "cd frontend && bun run dev",
+    "dev": "bun run dev:backend & cd frontend && bun run dev",
+    "build:frontend": "cd frontend && bun run build",
+    "preview": "cd frontend && bun run preview"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@elysiajs/cors": "^1.4.1",
+    "@elysiajs/static": "^1.4.7",
+    "dotenv": "^17.2.3",
+    "elysia": "^1.4.19",
+    "pdf-to-png-converter": "^3.11.0",
+    "pdfjs-dist": "^5.4.530",
+    "tesseract.js": "^7.0.0"
+  }
+}
