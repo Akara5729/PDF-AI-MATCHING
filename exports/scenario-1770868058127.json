@@ -1,71 +1,95 @@
 {
-  "scenarioId": "1770183880090",
-  "narrative": "Article generation failed: Authentication error",
+  "scenarioId": "1770868058127",
+  "narrative": "Alexandra M. Rodriguez and Michael J. Kim had been searching for their dream home in Kalamazoo, Michigan for months, but their efforts had been in vain until they met Kathryn L. Jenkins and Rachel M. Lee, two dedicated agents at Lakeshore Realty Group. Under the supervision of Mark A. Thompson, the firm's managing broker, Kathryn and Rachel had a reputation for being knowledgeable and responsive, which is exactly what Alexandra and Michael needed in their home-buying journey.\n\nAs they began to work together, Alexandra and Michael decided to formalize their relationship with Kathryn and Rachel by signing a buyer's agency agreement on February 12, 2026. The couple, who currently resides at 2810 Oakwood Dr, Kalamazoo, MI 49008, had been impressed by the agents' expertise and enthusiasm, and they were eager to start their home search in earnest. Alexandra can be reached at (269) 555-0456 or alex.rodriguez@email.com, while Michael prefers to be contacted at (269) 555-0789 or michael.kim@email.com. For convenience, they also set up a joint email address, kjenkins.rlee-buyers@email.com, where Kathryn and Rachel can send them updates and listings.\n\nThe agreement they signed will remain in effect for three months, expiring on May 15, 2026. Under the terms, Kathryn and Rachel will earn a commission of 2.5% of the purchase price, which will be paid by the seller at closing. With the paperwork complete, Alexandra and Michael were ready to begin their home search, and Kathryn and Rachel were excited to guide them every step of the way. As they embarked on this new chapter in their lives, the couple was confident that they had made the right decision in choosing Lakeshore Realty Group to represent them.",
   "answerKey": {
     "textFields": [
       {
         "name": "PM Brokerage Firm",
-        "value": "Sample PM Brokerage Firm",
+        "value": "Lakeshore Realty Group",
         "section": "Page 1 - Broker Info",
         "fieldType": "text"
       },
       {
         "name": "Designated Agent(s)",
-        "value": "Sample Designated Agent(s)",
+        "value": "Kathryn L. Jenkins, Rachel M. Lee",
         "section": "Page 1 - Agent Info",
         "fieldType": "text"
       },
       {
         "name": "Buyer's Email Address",
-        "value": "Sample Buyer's Email Address",
+        "value": "kjenkins.rlee-buyers@email.com",
         "section": "Page 1 - Buyer Info",
         "fieldType": "text"
       },
       {
         "name": "Supervisory Broker(s)",
-        "value": "Sample Supervisory Broker(s)",
+        "value": "Mark A. Thompson",
         "section": "Page 1 - Broker Info",
         "fieldType": "text"
       },
       {
         "name": "Buyer(s)",
-        "value": "Sample Buyer(s)",
+        "value": "Alexandra M. Rodriguez and Michael J. Kim",
         "section": "Page 1 - Buyer Info",
         "fieldType": "text"
       },
       {
         "name": "Buyer's Home Address",
-        "value": "Sample Buyer's Home Address",
+        "value": "2810 Oakwood Dr, Kalamazoo, MI 49008",
         "section": "Page 1 - Buyer Info",
         "fieldType": "text"
       },
       {
         "name": "Buyer's Email Address(es)",
-        "value": "Sample Buyer's Email Address(es)",
+        "value": "alex.rodriguez@email.com, michael.kim@email.com",
         "section": "Page 1 - Buyer Info",
         "fieldType": "text"
       },
       {
         "name": "Buyer's Phone Number(s)",
-        "value": "Sample Buyer's Phone Number(s)",
+        "value": "(269) 555-0456, (269) 555-0789",
         "section": "Page 1 - Buyer Info",
         "fieldType": "text"
       },
       {
         "name": "Insert address(es)",
-        "value": "Sample Insert address(es)",
+        "value": "2810 Oakwood Dr, Kalamazoo, MI 49008",
         "section": "Page 1 - Property Info",
         "fieldType": "text"
       },
       {
-        "name": "Broker)   (Buyer) (Designated Agent)   (Buyer) Date",
-        "value": "Sample Broker)   (Buyer) (Designated Agent)   (Buyer) Date",
+        "name": "Broker",
+        "value": "Lakeshore Realty Group",
         "section": "Page 1 - Broker Info",
         "fieldType": "text"
       },
       {
+        "name": "Buyer",
+        "value": "Alexandra M. Rodriguez and Michael J. Kim",
+        "section": "Page 1 - Buyer Info",
+        "fieldType": "text"
+      },
+      {
+        "name": "Designated Agent",
+        "value": "Kathryn L. Jenkins, Rachel M. Lee",
+        "section": "Page 4 - Signature Section",
+        "fieldType": "text"
+      },
+      {
+        "name": "Buyer",
+        "value": "Alexandra M. Rodriguez and Michael J. Kim",
+        "section": "Page 1 - Buyer Info",
+        "fieldType": "text"
+      },
+      {
         "name": "Date",
-        "value": "Sample Date",
+        "value": "February 12, 2026",
+        "section": "Page 4 - Signature Section",
+        "fieldType": "text"
+      },
+      {
+        "name": "Date",
+        "value": "May 15, 2026",
         "section": "Page 4 - Signature Section",
         "fieldType": "text"
       }
@@ -136,5 +160,5 @@
       }
     ]
   },
-  "generatedAt": "2026-02-04T05:44:40.272Z"
+  "generatedAt": "2026-02-12T03:47:38.192Z"
 }
